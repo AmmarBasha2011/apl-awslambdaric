@@ -1,20 +1,20 @@
 {
-  "name": "awslambdaric",
-  "package": "awslambdaric",
-  "version": "1.0.0",
-  "title": "مكتبة awslambdaric — مكتبة awslambdaric للغة APL للغة APL",
-  "description": "مكتبة awslambdaric للغة APL. كلمات عربية للغة APL تلف حزمة awslambdaric.",
-  "entry": "awslambdaric_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "awslambdaric"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "awslambdaric"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-awslambdaric"
+ "name": "awslambdaric",
+ "package": "awslambdaric",
+ "version": "1.0.0",
+ "title": "مكتبة awslambdaric للغة APL",
+ "description": "مكتبة awslambdaric للغة APL. كلمات عربية للغة APL تلف حزمة awslambdaric.",
+ "entry": "awslambdaric_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "awslambdaric"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "awslambdaric"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-awslambdaric"
 }
