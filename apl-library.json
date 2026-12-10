@@ -3,7 +3,7 @@
  "package": "awslambdaric",
  "version": "1.0.0",
  "title": "مكتبة awslambdaric للغة APL",
- "description": "مكتبة awslambdaric للغة APL. كلمات عربية للغة APL تلف حزمة awslambdaric.",
+ "description": "وقت تشغيل Lambda بلغة بايثون بأسماء عربية: تهيئة السياق، ومصارف السجلات، وقراءة الترويسات.",
  "entry": "awslambdaric_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
